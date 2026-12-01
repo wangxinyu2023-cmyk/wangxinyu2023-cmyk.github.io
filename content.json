@@ -2,11 +2,11 @@
  "site": {
   "name": "Xinyu Wang",
   "tagline": "Architecture & urban design",
-  "intro": "Structures that respond to people and time: canopies that open for a market, rooms that step down a hillside, a projected doorway that wakes as you approach.",
+  "intro": "Structures that respond to people and time: a clinic beneath an elevated train, canopies that open for a market, rooms that step down a hillside, a projected doorway that wakes as you approach.",
   "email": "wangxinyu_2023@163.com",
   "links": [],
   "year": "2026",
-  "base_url": "https://wangxinyu2023-cmyk.github.io/",
+  "base_url": "https://xinyuwangstudio.com/",
   "about": {
    "headline": "Xinyu Wang is an architecture student working between structure, material and public life.",
    "bio": [
@@ -93,9 +93,629 @@
  },
  "projects": [
   {
-   "slug": "osborn-plaza",
+   "slug": "community-heat-health-lab",
    "publish": true,
    "no": "01",
+   "title": "Community Heat & Health Lab",
+   "year": "Fall 2026",
+   "kind": "Senior studio · Final",
+   "kind_short": "Senior studio · Final",
+   "category": "Studio",
+   "place": "Livonia Ave & Junius St, Brownsville, Brooklyn, NY",
+   "tools": "Rhino 8, Python, Ladybug Tools, Radiance, Blender Cycles, Photoshop",
+   "hero": "images/ds5/hero.jpg",
+   "thumb": "images/ds5/thumb.jpg",
+   "hero_alt": "Market day on Van Sinderen Avenue: fifteen carts open under the elevated L beside the glass strip of the lab.",
+   "hero_video": {
+    "src": "assets/media/ds5/ds5-teaser-1080.mp4",
+    "src_720": "assets/media/ds5/ds5-teaser-720.mp4"
+   },
+   "summary": "A clinic, a heat-and-health lab and a Wednesday market under the elevated L and 3 lines in Brownsville: a quiet room below the street, and a wall that opens in July and closes in January.",
+   "tags": [
+    "Public health",
+    "Heat resilience",
+    "Kinetic facade",
+    "Infrastructure reuse"
+   ],
+   "lede": [
+    "\"Shade is the first dose of care. It is not the whole treatment.\" In Brownsville people live 75.1 years, against 81.5 across New York (2013–22), and heat risk is five out of five. The site is two empty lots under two elevated lines, the L and the 3, at Livonia Avenue.",
+    "The midterm brought shade to Osborn Plaza with fifteen carts. The final keeps the shade the viaducts already give and adds what a canopy cannot: a quiet room, a room for two seasons, and people who can help."
+   ],
+   "stats": [
+    {
+     "value": "75.1 vs 81.5",
+     "label": "years of life, Brownsville vs New York, 2013–22"
+    },
+    {
+     "value": "82 → 9 dBA",
+     "label": "under the tracks vs the exam rooms (estimate)"
+    },
+    {
+     "value": "2,917 → 249 ft",
+     "label": "walk between the two lots, via the Public Link"
+    },
+    {
+     "value": "0°–90°",
+     "label": "glass flaps: closed in January, open in July"
+    }
+   ],
+   "intro_flow": "fromcart",
+   "flows": {
+    "fromcart": {
+     "title": "From cart to building",
+     "steps": [
+      [
+       "Shade is infrastructure",
+       "The viaducts already give it"
+      ],
+      [
+       "One surface moves",
+       "Canopy in July, glass in January"
+      ],
+      [
+       "Grow, sell, teach, check",
+       "Garden, market, kitchen, clinic"
+      ],
+      [
+       "Swap, don't repair",
+       "Bolted kit, no piece over 2 t"
+      ],
+      [
+       "Walk to it",
+       "249 ft Public Link, step-free"
+      ]
+     ]
+    },
+    "heatday": {
+     "title": "On a heat-wave day",
+     "steps": [
+      [
+       "The day before",
+       "The clinic calls its high-risk patients"
+      ],
+      [
+       "The city's alert",
+       "The cooling room opens"
+      ],
+      [
+       "748 sf of cool refuge",
+       "Open to anyone, flaps up"
+      ],
+      [
+       "In January",
+       "The same rooms keep people warm"
+      ],
+      [
+       "Count it",
+       "Visits, calls and felt temperature"
+      ]
+     ]
+    }
+   },
+   "blocks": [
+    {
+     "no": "01",
+     "title": "The question",
+     "toc": "Question",
+     "items": [
+      {
+       "kind": "text",
+       "text": [
+        "Brownsville has the shortest lives in New York: 75.1 years against 81.5 across the city, and a heat-vulnerability score of five out of five. On the hottest days the risk falls on older people, on homes without working air conditioning and on streets without shade.",
+        "The site is two empty lots on Van Sinderen Avenue, where the elevated 3 train and the L cross: steel overhead, a train every few minutes, 82 dBA at the curb. The least likely place for a quiet room, and that is the brief."
+       ]
+      },
+      {
+       "kind": "wide",
+       "src": "images/ds5/r-aerial-se.jpg",
+       "caption": "The two lots from the south-east: the lab and clinic under the 3, the strip under the L, the footbridge between them."
+      },
+      {
+       "kind": "half",
+       "src": "images/ds5/c-life.jpg",
+       "caption": "75.1 years: the shortest life expectancy of New York's 59 community districts (NYC Health Department, 2013–22 average)."
+      },
+      {
+       "kind": "half",
+       "src": "images/ds5/d-keymap.jpg",
+       "caption": "Key map: where the 3 and the L cross, 1:3,300."
+      }
+     ]
+    },
+    {
+     "no": "02",
+     "title": "Midterm to final",
+     "toc": "Midterm",
+     "items": [
+      {
+       "kind": "text",
+       "text": [
+        "The midterm put fifteen bamboo-and-reed carts on Osborn Plaza, a few blocks away. Shade worked: on a 92 °F July afternoon, very strong heat stress fell from 21% to 9% of the plaza.",
+        "But the plaza stayed in strong heat stress, and a canopy has no winter, no quiet and no nurse. The final keeps the cart and builds what it could not carry: a clinic below the street, a wall that changes with the seasons, and a market day that brings the carts back every Wednesday."
+       ]
+      },
+      {
+       "kind": "related",
+       "slug": "osborn-plaza",
+       "label": "Midterm → Final",
+       "title": "Osborn Plaza Market Canopy",
+       "text": "Shade is the first dose of care. It is not the whole treatment. The midterm carts brought shade to a plaza; this building adds the rest.",
+       "go": "Open the midterm"
+      },
+      {
+       "kind": "half",
+       "src": "images/ds5/r-cart-unfolded.jpg",
+       "caption": "The midterm cart, unfolded: table, planters, masts and canopy. It comes back here on market day."
+      },
+      {
+       "kind": "half",
+       "src": "images/osborn/market-closeup.jpg",
+       "caption": "Midterm: market day on Osborn Plaza, 16 July, 4 pm."
+      }
+     ]
+    },
+    {
+     "id": "model",
+     "no": "03",
+     "title": "Four moves, one year",
+     "toc": "Model",
+     "items": [
+      {
+       "kind": "model3d",
+       "anim": "season",
+       "script": "assets/anim/community-heat-health-lab.js",
+       "src": "assets/models/community-heat-health-lab.js",
+       "labels": [
+        "Seasonal glass flaps",
+        "Brick + terracotta lab",
+        "Sunken court",
+        "Quiet core, 12 ft down",
+        "Public Link",
+        "The L and the 3"
+       ],
+       "hint": "Scroll through a year, drag to turn it",
+       "caption": "Four moves on two lots: a Quiet Core 12 ft below the street, a Sunken Court that brings daylight down to it, Seasonal Flaps that make the strip a canopy in July and a glass room in January, and a Public Link over the footbridge. Built from the Rhino model; the flaps fold as drawn on the kit."
+      }
+     ]
+    },
+    {
+     "no": "04",
+     "title": "Quiet Core",
+     "items": [
+      {
+       "kind": "text",
+       "text": [
+        "Under the 3 the street reads 82 dBA. The clinic goes 12 ft down: exam and counselling rooms are cross-laminated timber boxes on rubber bearings, set inside a concrete box that never touches the viaduct.",
+        "Wall by wall the noise steps down: 48 dBA at the market, 39 at reception, about 9 in an exam room (estimate). Gotham Health runs the clinic, and calls its high-risk patients before a heat day."
+       ]
+      },
+      {
+       "kind": "half",
+       "src": "images/ds5/r-clinic-exam.jpg",
+       "caption": "Exam room: a timber box inside the concrete box."
+      },
+      {
+       "kind": "plate",
+       "src": "images/ds5/d-plan-b1.jpg",
+       "caption": "Lab B1 plan: the quiet clinic around the sunken court.",
+       "label": "Lab B1 plan",
+       "scale": "1/4\" = 1'-0\"",
+       "note": "The quiet clinic around the sunken court: four exam rooms, two counselling rooms and a clinic street."
+      },
+      {
+       "kind": "half",
+       "src": "images/ds5/c-dba.jpg",
+       "caption": "From 82.5 to 9 dBA, room by room (noise-zoning model, busiest weekday hour; estimate)."
+      },
+      {
+       "kind": "half",
+       "src": "images/ds5/r-clinic-waiting.jpg",
+       "caption": "Clinic waiting, beside the sunken court."
+      }
+     ]
+    },
+    {
+     "no": "05",
+     "title": "Seasonal Flaps",
+     "items": [
+      {
+       "kind": "text",
+       "text": [
+        "Under the L one strip holds the lobby, cooling room, kitchen and market room. Its street wall is one moving surface: bi-fold glass flaps hung from a top hinge.",
+        "In July they fold up into a 4'-6\" canopy, open to the air and the street. In March and October they stand at 45°. In January they close into a warm glass room, 48 dBA inside against 82 outside. The same rooms are a cooling centre in summer and a warming room in winter."
+       ]
+      },
+      {
+       "kind": "third",
+       "src": "images/ds5/d-flap-motion.jpg",
+     "tall": true,
+       "caption": "Flap motion: two leaves on one hinge line, 0° to 90°."
+      },
+      {
+       "kind": "half",
+       "src": "images/ds5/r-flaps-july.jpg",
+       "caption": "July: flaps up, the strip open to the street."
+      },
+      {
+       "kind": "half",
+       "src": "images/ds5/r-flaps-january.jpg",
+       "caption": "January: flaps closed, a warm glass room."
+      },
+      {
+       "kind": "plate",
+       "src": "images/ds5/d-flap-seasons.jpg",
+       "caption": "One flap, three seasons.",
+       "label": "One flap, three seasons",
+       "note": "July 90°, open; March 45°, half open; January 0°, closed. Between them: the year's temperatures and how much summer sun the L already blocks."
+      },
+      {
+       "kind": "half",
+       "src": "images/ds5/d-detail-flap.jpg",
+       "caption": "D2 glass skin and flap, 1\" = 1'-0\".",
+       "more": true
+      }
+     ]
+    },
+    {
+     "no": "06",
+     "title": "Sunken Court and Public Link",
+     "toc": "Court + Link",
+     "items": [
+      {
+       "kind": "text",
+       "text": [
+        "Between the clinic rooms a court drops to the clinic floor and brings daylight and air 12 ft down. The earth around it stays near 62 °F at 13 ft; in the shade of the L alone, the felt temperature still reaches 99 °F."
+       ]
+      },
+      {
+       "kind": "full",
+       "src": "images/ds5/r-sunken-court.jpg",
+       "caption": "The sunken court: planting, daylight and the clinic street below the walkway."
+      },
+      {
+       "kind": "plate",
+       "src": "images/ds5/d-section-b.jpg",
+       "caption": "Long section B: concrete box below, timber kit above.",
+       "label": "Long section B",
+       "scale": "1/4\" = 1'-0\"",
+       "note": "The concrete box below, the timber kit above, the 3 line overhead and the court between."
+      },
+      {
+       "kind": "text",
+       "text": [
+        "The two lots are 61 ft apart, but the tracks and a freight cut make the walk 2,917 ft. The Public Link opens the footbridge to everyone, with a lift at each end: 249 ft, step-free, at any hour."
+       ]
+      },
+      {
+       "kind": "wide",
+       "src": "images/ds5/d-public-link.jpg",
+       "caption": "Public Link: where the 3 and the L cross."
+      },
+      {
+       "kind": "half",
+       "src": "images/ds5/c-walk.jpg",
+       "caption": "61 ft apart, 2,917 ft to walk today, 249 ft with the Public Link (OSM walk network)."
+      },
+      {
+       "kind": "half",
+       "src": "images/ds5/r-bridge-terrace.jpg",
+       "caption": "The bridge terrace, on the way from the lab to the Public Link."
+      },
+      {
+       "kind": "half",
+       "src": "images/ds5/c-utci.jpg",
+       "caption": "Shade alone: under the L the felt temperature still reaches 99 °F on the hottest typical day (Ladybug Tools UTCI, modelled).",
+       "more": true
+      }
+     ]
+    },
+    {
+     "no": "07",
+     "title": "Market Day",
+     "items": [
+      {
+       "kind": "text",
+       "text": [
+        "Every Wednesday from 4 to 7 pm the street under the L becomes the market. The fifteen midterm carts roll out of the strip and open along Van Sinderen, and Health Bucks double SNAP at the stalls: $10 buys $20 of produce.",
+        "The cooling garden, the teaching kitchen and the health counter stay open around it, so a check-up and a bag of greens are on the same walk."
+       ]
+      },
+      {
+       "kind": "full",
+       "src": "images/ds5/hero.jpg",
+       "caption": "Market day on Van Sinderen: fifteen carts open under the L, Wednesday 4–7 pm."
+      },
+      {
+       "kind": "half",
+       "src": "images/ds5/r-market-street.jpg",
+       "caption": "The market room opens onto the street under the viaduct."
+      },
+      {
+       "kind": "half",
+       "src": "images/ds5/c-snap.jpg",
+       "caption": "$10 of SNAP buys $20 of produce: Health Bucks at the market, and a $48 cooking class for twelve."
+      }
+     ]
+    },
+    {
+     "no": "08",
+     "title": "A day in the building",
+     "toc": "A day",
+     "items": [
+      {
+       "kind": "sequence",
+       "anim": "wipe",
+       "hint": "Scroll through the day",
+       "caption": "From the morning garden to the late strip: one building, nine rooms, each run by someone from the neighbourhood.",
+       "frames": [
+        {
+         "src": "images/ds5/r-garden.jpg",
+         "title": "8 am",
+         "text": "Cooling garden"
+        },
+        {
+         "src": "images/ds5/r-screening.jpg",
+         "title": "10 am",
+         "text": "Screening at the sidewalk"
+        },
+        {
+         "src": "images/ds5/r-kitchen.jpg",
+         "title": "Noon",
+         "text": "Teaching kitchen"
+        },
+        {
+         "src": "images/ds5/r-lab.jpg",
+         "title": "2 pm",
+         "text": "Wet lab above the street"
+        },
+        {
+         "src": "images/ds5/r-street.jpg",
+         "title": "4 pm",
+         "text": "Under the L"
+        },
+        {
+         "src": "images/ds5/r-active-health.jpg",
+         "title": "5 pm",
+         "text": "Active-health studio"
+        },
+        {
+         "src": "images/ds5/r-community-hall.jpg",
+         "title": "7 pm",
+         "text": "Residents' meeting"
+        },
+        {
+         "src": "images/ds5/r-tool-library.jpg",
+         "title": "Saturday",
+         "text": "Tool library: fix it, borrow it"
+        },
+        {
+         "src": "images/ds5/r-night.jpg",
+         "title": "9 pm",
+         "text": "The strip stays open"
+        }
+       ]
+      },
+      {
+       "kind": "flow",
+       "flow": "heatday"
+      },
+      {
+       "kind": "text",
+       "text": [
+        "The partners are part of the design. BCCC, the Brownsville Community Culinary Center, teaches in the kitchen and runs the Wednesday demo. The NYC Health Department brings educators, Health Bucks and the cooling-room designation. Gotham Health runs screening at the street and the clinic below."
+       ]
+      },
+      {
+       "kind": "half",
+       "src": "images/ds5/c-partners.jpg",
+       "caption": "Partners and the rooms they run."
+      },
+      {
+       "kind": "half",
+       "src": "images/ds5/r-classroom.jpg",
+       "caption": "Community classroom, half sunk: healthy eating and diabetes prevention.",
+       "more": true
+      },
+      {
+       "kind": "half",
+       "src": "images/ds5/r-pharmacy.jpg",
+       "caption": "Pharmacy and health counter.",
+       "more": true
+      },
+      {
+       "kind": "half",
+       "src": "images/ds5/r-kitchen-class.jpg",
+       "caption": "Teaching kitchen: a cooking class.",
+       "more": true
+      },
+      {
+       "kind": "half",
+       "src": "images/ds5/r-strip-walk.jpg",
+       "caption": "The strip walkway and its planters.",
+       "more": true
+      }
+     ]
+    },
+    {
+     "no": "09",
+     "title": "Materials and construction",
+     "toc": "Material",
+     "items": [
+      {
+       "kind": "text",
+       "text": [
+        "Outside, brick and terracotta, the colours of the street. Inside, cross-laminated timber and glulam. Under the L, a galvanized steel kit on screw piles: every piece is bolted and none weighs more than 2 t, so the strip can come down and move on.",
+        "Only the clinic is permanent: a concrete box with rooms inside rooms. Against the same design in concrete and steel, upfront carbon drops by about 21% (estimate)."
+       ]
+      },
+      {
+       "kind": "half",
+       "src": "images/ds5/c-carbon.jpg",
+       "caption": "Upfront carbon, baseline in concrete and steel against this design: −21% (estimate; RICS WLCA, ICE v3 and EPD factors)."
+      },
+      {
+       "kind": "full",
+       "src": "images/ds5/r-dusk-west.jpg",
+       "caption": "West entrance at dusk: brick and terracotta under the 3."
+      },
+      {
+       "kind": "text",
+       "text": [
+        "Both buildings come apart in the same four layers: roof, skin, frame and what lies below grade. The lab keeps its frame; the strip is a kit that can be unbolted, loaded on a truck and rebuilt on the next lot."
+       ]
+      },
+      {
+       "kind": "third",
+       "src": "images/ds5/d-lab-exploded.jpg",
+       "caption": "Lab, exploded: roof, skin, frame, below grade."
+      },
+      {
+       "kind": "third",
+       "src": "images/ds5/d-strip-kit.jpg",
+       "caption": "Strip kit: roof, skin, frame, below grade."
+      },
+      {
+       "kind": "plate",
+       "src": "images/ds5/d-kit-pieces.jpg",
+       "caption": "Every piece 2 t or less.",
+       "label": "Every piece 2 t or less",
+       "note": "Timber-concrete floor panel, glulam beam and column, retaining block, helical pile, earth block, steel portal, glass flap leaf. Each part to its own scale."
+      },
+      {
+       "kind": "half",
+       "src": "images/ds5/d-detail-brick.jpg",
+       "caption": "D1 lab brick wall, 1\" = 1'-0\".",
+       "more": true
+      }
+     ]
+    },
+    {
+     "no": "10",
+     "title": "Drawings at scale",
+     "toc": "Drawings",
+     "items": [
+      {
+       "kind": "plate",
+       "src": "images/ds5/d-site-plan.jpg",
+       "caption": "Site plan.",
+       "label": "Site plan",
+       "scale": "1:250",
+       "note": "The building in context, north to the left: the lab and clinic under the 3, the strip under the L."
+      },
+      {
+       "kind": "plate",
+       "src": "images/ds5/d-plan-l1.jpg",
+       "caption": "Lab L1 plan.",
+       "label": "Lab L1 plan",
+       "scale": "1/4\" = 1'-0\"",
+       "note": "Preventive care at the street: main lobby and check-in, pharmacy, screening, health education."
+      },
+      {
+       "kind": "plate",
+       "src": "images/ds5/d-plan-l2.jpg",
+       "caption": "Lab L2 plan.",
+       "label": "Lab L2 plan",
+       "scale": "1/4\" = 1'-0\"",
+       "note": "Wet labs bend around the viaduct columns."
+      },
+      {
+       "kind": "plate",
+       "src": "images/ds5/d-strip-plans.jpg",
+       "caption": "Strip plans.",
+       "label": "Strip plans",
+       "scale": "1/8\" = 1'-0\"",
+       "note": "Street level north and south, and the vaults below the north half."
+      },
+      {
+       "kind": "pair",
+       "pair": [
+        {
+         "src": "images/ds5/d-section-c.jpg",
+         "label": "Section C",
+         "scale": "1/4\" = 1'-0\"",
+         "caption": "Section C: the cooling room over the vault, 1/4\" = 1'-0\"."
+        },
+        {
+         "src": "images/ds5/d-section-d.jpg",
+         "label": "Section D",
+         "scale": "1/4\" = 1'-0\"",
+         "caption": "Section D: the half-sunken classroom, 1/4\" = 1'-0\"."
+        }
+       ],
+       "note": "Strip sections: the cooling room over the vault, and the half-sunken classroom."
+      },
+      {
+       "kind": "plate",
+       "src": "images/ds5/d-elevation-s.jpg",
+       "caption": "South elevation, Livonia Avenue.",
+       "label": "South elevation, Livonia Avenue",
+       "scale": "1/8\" = 1'-0\"",
+       "note": "The 3 line viaduct runs above the roof and is never touched."
+      },
+      {
+       "kind": "half",
+       "src": "images/ds5/d-cutaway.jpg",
+       "caption": "Lab cutaway: brick skin, bolted timber kit, clinic at −12'-0\"."
+      },
+      {
+       "kind": "half",
+       "src": "images/ds5/c-clearance.jpg",
+       "caption": "13–16 ft under the L: the strip roof sits at +11'-0\", below the lowest steel."
+      },
+      {
+       "kind": "plate",
+       "src": "images/ds5/d-court-section-24.jpg",
+       "caption": "Section through the sunken court.",
+       "label": "Section through the sunken court",
+       "scale": "1/2\" = 1'-0\"",
+       "note": "Looking east, at the scale of the physical model: this is the drawing that stands behind the 1:24 model."
+      }
+     ]
+    },
+    {
+     "no": "11",
+     "title": "The film",
+     "toc": "Film",
+     "items": [
+      {
+       "kind": "film",
+       "src": "assets/media/ds5/ds5-film-1080.mp4",
+       "src_720": "assets/media/ds5/ds5-film-720.mp4",
+       "poster": "assets/media/ds5/film-poster.jpg",
+       "title": "Community Heat & Health Lab, the final film",
+       "caption": "The final film, 3:31, with sound. Blender Cycles from the Rhino model; the soundtrack follows the noise zones, from 82–83 dBA under the L to the quiet exam rooms."
+      }
+     ]
+    }
+   ],
+   "boards": [
+    {
+     "src": "images/ds5/board-01.jpg",
+     "caption": "Panel 1: Two lots under two lines"
+    },
+    {
+     "src": "images/ds5/board-02.jpg",
+     "caption": "Panel 2: A quiet room below the street"
+    },
+    {
+     "src": "images/ds5/board-03.jpg",
+     "caption": "Panel 3: Care at the street, labs above"
+    },
+    {
+     "src": "images/ds5/board-04.jpg",
+     "caption": "Panel 4: Open in July, closed in January"
+    },
+    {
+     "src": "images/ds5/board-05.jpg",
+     "caption": "Panel 5: Market day, bolted above, permanent below"
+    }
+   ],
+   "note": "Parsons School of Design, ARCH Design Studio 5, Fall 2026, Phase 3. Renders are Blender Cycles views of the Rhino model with an AI-assisted finish. Noise (FTA method), comfort (Ladybug Tools, Radiance) and carbon figures are modelled estimates."
+  },
+  {
+   "slug": "osborn-plaza",
+   "publish": true,
+   "no": "02",
    "title": "Osborn Plaza Market Canopy",
    "year": "Fall 2026",
    "kind": "Senior studio · Midterm",
@@ -455,12 +1075,19 @@
      ]
     }
    },
-   "intro_flow": "process"
+   "intro_flow": "process",
+   "related": {
+    "slug": "community-heat-health-lab",
+    "label": "Continues in the final",
+    "title": "Community Heat & Health Lab",
+    "text": "Shade is the first dose of care. It is not the whole treatment. The same fifteen carts return every Wednesday under the L, beside a clinic, a lab and a quiet room.",
+    "go": "Open the final"
+   }
   },
   {
    "slug": "clinton-hill",
    "publish": true,
-   "no": "02",
+   "no": "03",
    "title": "The Vertical Village",
    "year": "Spring 2026",
    "kind": "Studio · Library and affordable housing",
@@ -795,7 +1422,7 @@
   {
    "slug": "between-levels",
    "publish": true,
-   "no": "03",
+   "no": "04",
    "title": "Between Levels",
    "year": "2026",
    "kind": "Self-initiated architecture project",
@@ -993,7 +1620,7 @@
   {
    "slug": "threshold-apparatus",
    "publish": true,
-   "no": "04",
+   "no": "05",
    "title": "Threshold Apparatus",
    "year": "2026",
    "kind": "Interactive installation · Moving image",
@@ -1450,7 +2077,7 @@
   {
    "slug": "human-race-motor",
    "publish": true,
-   "no": "05",
+   "no": "06",
    "title": "Human Race Motor",
    "year": "2026",
    "kind": "Individual work · Speculative urbanism",
@@ -1670,7 +2297,7 @@
   {
    "slug": "triangle-pavilions",
    "publish": true,
-   "no": "06",
+   "no": "07",
    "title": "Triangle Commons",
    "year": "Spring 2025",
    "kind": "Sophomore studio · Multi-purpose building",
@@ -1975,7 +2602,7 @@
   {
    "slug": "aleixo-porto",
    "publish": true,
-   "no": "07",
+   "no": "08",
    "title": "From Urbanity to Nature",
    "year": "",
    "kind": "Urban design · Wine culture community",

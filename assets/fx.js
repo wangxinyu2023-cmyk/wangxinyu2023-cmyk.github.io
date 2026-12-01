@@ -240,3 +240,24 @@
     if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(v).then(() => say('Copied', 'Email address copied'), fallback); else fallback();
   }));
 })();
+
+/* v8: hero video loop (muted, plays only while on screen, never under reduced motion or Save-Data) and the lazy film */
+(() => {
+  const D = document, reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const small = () => innerWidth <= 900 || (navigator.connection && navigator.connection.saveData);
+  const pick = v => (small() ? v.getAttribute('data-src-720') : v.getAttribute('data-src-1080')) || v.getAttribute('data-src-1080');
+  const hv = D.querySelector('[data-hero-vid]');
+  if (hv && !reduce && !(navigator.connection && navigator.connection.saveData)) {
+    let vis = true, armed = false;
+    const arm = () => { if (armed) return; armed = true; hv.src = pick(hv); hv.load(); };
+    hv.addEventListener('playing', () => hv.classList.add('on'));
+    const play = () => { const p = hv.play(); if (p && p.catch) p.catch(() => {}); };
+    new IntersectionObserver(es => es.forEach(e => { vis = e.isIntersecting; if (vis) { arm(); play(); } else if (armed) hv.pause(); }), { threshold: .05 }).observe(hv.closest('.p-hero') || hv);
+    D.addEventListener('visibilitychange', () => { if (D.hidden) hv.pause(); else if (vis && armed) play(); });
+  }
+  D.querySelectorAll('[data-film]').forEach(v => {
+    const set = () => { if (!v.src) { v.src = pick(v); v.preload = 'metadata'; } };
+    new IntersectionObserver((es, o) => { if (es.some(e => e.isIntersecting)) { o.disconnect(); set(); } }, { rootMargin: '400px 0px' }).observe(v);
+    v.addEventListener('play', () => D.querySelectorAll('[data-film]').forEach(o => { if (o !== v) o.pause(); }));
+  });
+})();
